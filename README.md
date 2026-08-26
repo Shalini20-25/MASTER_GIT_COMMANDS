@@ -1,5 +1,5 @@
 # 🧑‍💻 Master Git Command
-Your one‑stop quick revision guide for essential Git commands.
+Your one‑step quick revision guide for essential Git commands.
 
 ---
 
